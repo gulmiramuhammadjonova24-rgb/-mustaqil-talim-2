@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurslar - KiberTalim</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- jQuery kutubxonasini ulanishi -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+    <section class="courses-container">
+        <h2>Bizning ta'lim kurslarimiz</h2>
+
+        <!-- 1-kurs -->
+        <div class="course-card">
+            <h3>1-kurs: Kiberxavfsizlik Asoslari</h3>
+            <p><strong>Mazmuni:</strong> Parollar xavfsizligi, ikki bosqichli autentifikatsiya (2FA), shaxsiy
+                ma'lumotlarni himoya qilish.</p>
+            <p><strong>Davomiyligi:</strong> 2 hafta</p>
+        </div>
+
+        <!-- 2-kurs -->
+        <div class="course-card">
+            <h3>2-kurs: Tarmoq Himoyasi</h3>
+            <p><strong>Mazmuni:</strong> Wi-Fi tarmoqlarini himoya qilish, VPN texnologiyalari va shifrlash turlari.</p>
+            <p><strong>Davomiyligi:</strong> 3 hafta</p>
+        </div>
+
+        <!-- 3-kurs -->
+        <div class="course-card">
+            <h3>3-kurs: Etik Xakerlik</h3>
+            <p><strong>Mazmuni:</strong> Penetratsiya testlari (Pentest) va xavfsizlik kamchiliklarini aniqlash.</p>
+            <p><strong>Davomiyligi:</strong> 4 hafta</p>
+        </div>
+    </section>
+
+    <!-- Navigatsiya menyusi -->
+    <header>
+        <div class="logo">🛡️ KiberTalim</div>
+        <nav>
+            <a href="index.html">Bosh sahifa</a>
+            <a href="kurslar.html" class="active">Kurslar</a>
+            <a href="index.html#aloqa">Bog'lanish</a>
+        </nav>
+    </header>
+
+    <!-- Kurslar qismi -->
+    <section class="courses-section">
+        <div class="courses-header">
+            <h1>Ta'lim Yo'nalishlari</h1>
+            <p>O'zingizga mos bo'lgan darajadagi kursni tanlang va o'qishni boshlang.</p>
+        </div>
+
+        <div class="courses-grid">
+            <!-- 1-kurs -->
+            <div class="course-card">
+                <span class="badge beginner">Boshlang'ich</span>
+                <h3>🟢 Kiberxavfsizlik Asoslari</h3>
+                <p>Axborot xavfsizligining fundamental tushunchalari, shaxsiy ma'lumotlarni himoya qilish va xavfsiz
+                    parol yaratish.</p>
+                <a href="#" class="btn">Kursni boshlash</a>
+            </div>
+
+            <!-- 2-kurs -->
+            <div class="course-card">
+                <span class="badge intermediate">O'rta</span>
+                <h3>🟡 Tarmoq Xavfsizligi</h3>
+                <p>TCP/IP protokollari, tarmoq trafigini tahlil qilish, Firewall va VPN texnologiyalarini sozlash.</p>
+                <a href="#" class="btn">Kursni boshlash</a>
+            </div>
+
+            <!-- 3-kurs -->
+            <div class="course-card">
+                <span class="badge advanced">Ilg'or</span>
+                <h3>🔴 Etik Xakerlik (Ethical Hacking)</h3>
+                <p>Zaifliklarni qidirish (Penetration Testing), Kali Linux va veb-ilovalar xavfsizligini ta'minlash
+                    usullari.</p>
+                <a href="#" class="btn">Kursni boshlash</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 KiberTalim. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+
+</html>
